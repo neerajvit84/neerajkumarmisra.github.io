@@ -1,87 +1,195 @@
 [
   {
-    "year": 2026,
+    "year": 2027,
     "type": "Journal",
-    "title": "A Quantum Arithmetic Logic Unit Design Flow in IBM Qiskit with Clifford+T Mapping for Emerging VLSI Systems",
-    "authors": "Neeraj Kumar Misra; Nirupma Pathak; Seyed Sajad Ahmadpour; Mojtaba Noorallahzadeh",
-    "venue": "Integration"
+    "title": "A quantum arithmetic logic unit design flow in IBM Qiskit with Clifford+T mapping for emerging VLSI systems",
+    "authors": "Neeraj Kumar Misra; Nirupma Pathak; Seyed-Sajad Ahmadpour; Mojtaba Noorallahzadeh",
+    "venue": "Integration",
+    "doi": "10.1016/j.vlsi.2026.102861"
   },
   {
     "year": 2026,
     "type": "Journal",
-    "title": "Design and Noise-Aware Validation of a Testable Dual-Edge Triggered Reversible D Flip-Flop Using IBM Quantum Qiskit Simulation",
-    "authors": "Neeraj Kumar Misra; Nirupma Pathak; Seyed-Sajad Ahmadpour; Murugaperumal Krishnamoorthy; Mojtaba Noorallahzadeh; Mrinal Goswami; Bandan Kumar Bhoi; Sambit Satpathy",
-    "venue": "Integration"
+    "title": "A comprehensive review of nanomaterial advances in green hydrogen production and storage systems",
+    "authors": "Murugaperumal Krishnamoorthy; D. Ashokaraju; N. Muraly; Neeraj Kumar Misra; Arulselvi Ramasamy; Shanmugasundaram Hariharan; K. Sangeetha",
+    "venue": "Discover Sustainability",
+    "doi": "10.1007/s43621-026-03774-w"
   },
   {
     "year": 2026,
     "type": "Journal",
     "title": "Hardware-validated parity-preserving reversible Vedic multiplier: Clifford+T resource analysis and IBM quantum evaluation",
     "authors": "Naga Raju Bathula; Neeraj Kumar Misra",
-    "venue": "e-Prime – Nexus of Electrical Electronic and Intelligent Engineering"
-  },
-  {
-    "year": 2026,
-    "type": "Journal",
-    "title": "Layout Optimization and Physical Verification of Complex Quantum-Dot Cellular Automata Circuits for High-Performance Computing",
-    "authors": "Muhammad Zohaib; Seyed-Sajad Ahmadpour; Nima Jafari Navimipour; Neeraj Kumar Misra",
-    "venue": "Integration"
-  },
-  {
-    "year": 2026,
-    "type": "Journal",
-    "title": "Noise-Aware Reversible PLA Design with Added Feature of Testability, and Simulation with Quantum Computer for Energy Sustainability Applications",
-    "authors": "Peyyala Balakrishna; Neeraj Kumar Misra",
-    "venue": "Journal of Circuits, Systems and Computers"
-  },
-  {
-    "year": 2026,
-    "type": "Journal",
-    "title": "Parasitically coupled 16-port massive MIMO antenna for mmWave applications",
-    "authors": "Brijesh Mishra; Himanshu Sharma; Neeraj Kumar Misra; Sameena Pathan",
-    "venue": "Scientific Reports"
-  },
-  {
-    "year": 2026,
-    "type": "Journal",
-    "title": "Parity-Preserving Reversible Sequential Logic for Quantum Systems: Miller Synthesis, NCV Mapping, and IBM Quantum Validation",
-    "authors": "Mojtaba Noorallahzadeh; Mohammad Mosleh; Seyed Sajad Ahmadpour; Neeraj Kumar Misra; Amin Mehranzadeh; Mohsen Chekin",
-    "venue": "Integration"
-  },
-  {
-    "year": 2026,
-    "type": "Journal",
-    "title": "Quantum Overflow Detection for Reliable Bioinspired Image Enhancement",
-    "authors": "Neeraj Kumar Misra; Nirupma Pathak",
-    "venue": "IEEE Access"
+    "venue": "e-Prime - Nexus of Electrical, Electronic, and Intelligent Engineering",
+    "doi": "10.1016/j.eprime.2026.201223"
   },
   {
     "year": 2026,
     "type": "Journal",
     "title": "Scalable Binary-to-Gray and Gray-to-Binary Converters in pNML: Analysis of Latency, Energy–Delay Tradeoffs, and Computational Asymmetry",
     "authors": "Naga Raju Bathula; Neeraj Kumar Misra",
-    "venue": "IEEE Access"
+    "venue": "IEEE Access",
+    "doi": "10.1109/ACCESS.2026.3717860"
   },
   {
     "year": 2026,
     "type": "Journal",
-    "title": "Signed multiplication architecture using Vedic Urdhva Tiryagbhyam algorithm",
-    "authors": "Dharamvir Kumar; Manoranjan Pradhan; Neeraj Kumar Misra; Bandan Bhoi",
-    "venue": "FACTA UNIVERSITATIS Series Electronics and Energetics"
+    "title": "Layout optimization and physical verification of complex quantum-dot cellular automata circuits for high-performance computing",
+    "authors": "Muhammad Zohaib; Seyed-Sajad Ahmadpour; Nima J. Navimpour; Neeraj Kumar Misra",
+    "venue": "Integration",
+    "doi": "10.1016/j.vlsi.2026.102714"
   },
   {
     "year": 2026,
     "type": "Journal",
-    "title": "Universal-Gate-Driven Efficient 3-D Vedic Multiplier Designs for Nanoscale Logic Systems With Application of High-Performance Computing",
+    "title": "SIGNED MULTIPLICATION ARCHITECTURE USING VEDIC URDHVA TIRYAGBHYAM ALGORITHM",
+    "authors": "Dharamvir Kumar; Manoranjan Pradhan; Neeraj Kumar Misra; Bandan Kumar Bhoi",
+    "venue": "Facta Universitatis, Series: Electronics and Energetics",
+    "doi": "10.2298/FUEE2601137K"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "Design and Noise-Aware Validation of a Testable Dual-Edge Triggered Reversible D Flip-Flop Using IBM Quantum Qiskit Simulation",
+    "authors": "Neeraj Kumar Misra; Nirupma Pathak; Seyed Sajad Ahmadpour; Murugaperumal Krishnamoorthy; Mojtaba Noorallahzadeh; Mrinal Goswami; Bandan Kumar Bhoi; Sambit Satpathy",
+    "venue": "Integration",
+    "doi": "10.1016/j.vlsi.2026.102689"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "Hybrid Adaptive Kalman–Variational Mode Decomposition Framework for High-Precision Frequency Estimation in Noisy and Non-Stationary Environments",
+    "authors": "Thirumalesh Nizampatnam; Neeraj Kumar Misra",
+    "venue": "IEEE Access",
+    "doi": "10.1109/ACCESS.2026.3740137"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "A low-quantum-cost reversible circuit for future image-processing hardware: design and Qiskit-based verification",
+    "authors": "Mojtaba Noorallahzadeh; Seyed-Sajad Ahmadpour; Neeraj Kumar Misra; Muhammad Ateeq; Naim Ajlouni; Nima Jafari Navimipour",
+    "venue": "Ain Shams Engineering Journal",
+    "doi": "10.1016/j.asej.2026.104420"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "Quantum Overflow Detection for Reliable Bioinspired Image Enhancement",
+    "authors": "Neeraj Kumar Misra; Nirupma Pathak",
+    "venue": "IEEE Access",
+    "doi": "10.1109/ACCESS.2026.3686925"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "Parasitically coupled 16-port massive MIMO antenna for mmWave applications",
+    "authors": "Brijesh Mishra; Himanshu Sharma; Neeraj Kumar Misra; Aditya Kumar Singh; T.Y. Satheesha; Sameena Pathan",
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-026-55671-x"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "Universal-Gate-Driven Efficient 3-D Vedic Multiplier Designs for Nanoscale Logic Systems with Application of High-Performance Computing",
     "authors": "Naga Raju Bathula; Neeraj Kumar Misra",
-    "venue": "IEEE Access"
+    "venue": "IEEE Access",
+    "doi": "10.1109/ACCESS.2026.3664699"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "Parity-preserving reversible sequential logic for quantum systems: Miller synthesis, NCV mapping, and IBM quantum validation",
+    "authors": "Mojtaba Noorallahzadeh; Mohammad Mosleh; Seyed-Sajad Ahmadpour; Neeraj Kumar Misra; Amin Mehranzadeh; Mohsen Chekin",
+    "venue": "Integration",
+    "doi": "10.1016/j.vlsi.2026.102750"
+  },
+  {
+    "year": 2026,
+    "type": "Journal",
+    "title": "Noise-Aware Reversible PLA Design with Added Feature of Testability, and Simulation with Quantum Computer for Energy Sustainability Applications",
+    "authors": "P. Balakrishna; Neeraj Kumar Misra",
+    "venue": "Journal of Circuits, Systems and Computers",
+    "doi": "10.1142/S0218126626502312"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "Optimizing software cost estimation with a novel adaptation-based approach using evolutionary algorithms",
+    "authors": "Avjeet Singh; Shailendra Pratap Singh; Neeraj Kumar Misra; Sambit Satpathy",
+    "venue": "Discover Computing",
+    "doi": "10.1007/s10791-025-09571-9"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "A nano-design of a quantum-based arithmetic and logic unit for enhancing the efficiency of the future IoT applications",
+    "authors": "Seyed Sajad Ahmadpour; Maryam Zaker; Nima Jafari Navimipour; Neeraj Kumar Misra; Muhammad Zohaib; Sankit Kassa; Arash Heidari; Ahmad Habibizad Navin; Mehdi Hosseinzadeh; Musawer Hakimi",
+    "venue": "AIP Advances",
+    "doi": "10.1063/5.0247642"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "A New Median Filter Circuit Design Based on Atomic Silicon Quantum-Dot for Digital Image Processing and IoT Applications",
+    "authors": "Seyed-Sajad Ahmadpour; Danial Bakhshayeshi Avval; Nima Jafari Navimipour; Hadi Rasmi; Arash Heidari; Sankit Kassa; Neeraj Kumar Misra; Ahmad Habibizad Navin; Mohammad Mosleh; Mehdi Hosseinzadeh; Mukesh Patidar",
+    "venue": "IEEE Internet of Things Journal",
+    "doi": "10.1109/JIOT.2025.3553706"
   },
   {
     "year": 2025,
     "type": "Journal",
     "title": "A deep learning-based novel model for masked face recognition",
     "authors": "B. Anil Kumar; Neeraj Kumar Misra",
-    "venue": "Soft Computing"
+    "venue": "Soft Computing",
+    "doi": "10.1007/s00500-025-10866-8"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "A new design of arithmetic and logic unit for enhancing the security of future internet of things devices using quantum-dot technology",
+    "authors": "Maryam Zaker; Seyed Sajad Ahmadpour; Nima Jafari Navimipour; Muhammad Zohaib; Neeraj Kumar Misra; Sankit Kassa; Ahmad Habibizad Navin; Arash Heidari; Mehdi Hosseinzadeh; Omar I. Alsaleh",
+    "venue": "Engineering Applications of Artificial Intelligence",
+    "doi": "10.1016/j.engappai.2025.112113"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "Blockchain-based coal supply chain management system for thermal power plants",
+    "authors": "Md. Imran Alam; Shwet Khatri; Dhirendra Kumar Shukla; Neeraj Kumar Misra; Sambit Satpathy; Musawer Hakimi",
+    "venue": "Discover Computing",
+    "doi": "10.1007/s10791-025-09512-6"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "Hybrid CMNV2: DeepFake faces classification and recognition using deep learning methods",
+    "authors": "B. Anil Kumar; Neeraj Kumar Misra; Nirupma Pathak; Seyed-Sajad Ahmadpour; Murugaperumal Krishnamoorthy; Dhirendra Kumar Shukla; Mukesh Patidar; Musawer Hakimi",
+    "venue": "Results in Engineering",
+    "doi": "10.1016/j.rineng.2025.107513"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "NANOTECHNOLOGY QCA-BASED SUB-COMPONENTS OF PROCESSOR DESIGN AND APPLICATION OF FUTURISTIC LOW-POWER DESIGN",
+    "authors": "Neeraj Kumar Misra; Nirupma Pathak; Bandan Kumar Bhoi; Seyed-Sajad Ahmadpour; Sankit R. Kassa; Nima Jafari Navimipour",
+    "venue": "Facta Universitatis, Series: Electronics and Energetics",
+    "doi": "10.2298/FUEE2501163M"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "A new nano-scale authentication architecture for improving the security of human-computer interaction systems based on quantum computing",
+    "authors": "Seyed-Sajad Ahmadpour; Muhammad Zohaib; Nima Jafari Navimipour; Neeraj Kumar Misra; Hadi Rasmi; Huseyn Salahov; Danial Bakhshayeshi Avval; Ahmad Habibizad Navin; Mehdi Hosseinzadeh",
+    "venue": "Analog Integrated Circuits and Signal Processing",
+    "doi": "10.1007/s10470-025-02390-4"
+  },
+  {
+    "year": 2025,
+    "type": "Journal",
+    "title": "Scalable and low-power reversible logic for future devices: QCA and IBM-based gate realization",
+    "authors": "Seyed-Sajad Ahmadpour; Nima Jafari Navimipour; Muhammad Zohaib; Neeraj Kumar Misra; Mahsa Rastegar Pour; Hadi Rasmi; Sankit Kassa; Jadav Chandra Das",
+    "venue": "Sustainable Computing: Informatics and Systems",
+    "doi": "10.1016/j.suscom.2025.101182"
   },
   {
     "year": 2025,
@@ -89,113 +197,53 @@
     "title": "A multi-level classification and prediction of unbalanced dataset real and fake faces using hybrid CMNV2 and deep learning methods",
     "authors": "B. Anil Kumar; Neeraj Kumar Misra",
     "venue": "International Journal of Machine Learning and Cybernetics",
-    "doi": "10.1007/s13042-024-10563-x"
+    "doi": "10.1007/s13042-025-02558-4"
   },
   {
     "year": 2025,
     "type": "Journal",
-    "title": "A nano-design of a quantum-based arithmetic and logic unit for enhancing the efficiency of the future IoT applications",
-    "authors": "Seyed-Sajad Ahmadpour; Maryam Zaker; Nima Jafari Navimipour; Muhammad Zohaib; Neeraj Kumar Misra; Sankit Kassa; Ahmad Habibizad Navin; Arash Heidari; Mehdi Hosseinzadeh; Omar I. Alsaleh",
-    "venue": "AIP Advances",
-    "doi": "10.1063/5.0247642"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "A new design of arithmetic and logic unit for enhancing the security of future internet of things devices using quantum-dot technology",
-    "authors": "Maryam Zaker; Seyed-Sajad Ahmadpour; Nima Jafari Navimipour; Muhammad Zohaib; Neeraj Kumar Misra; Sankit Kassa; Ahmad Habibizad Navin; Arash Heidari; Mehdi Hosseinzadeh; Omar I. Alsaleh",
-    "venue": "Engineering Applications of Artificial Intelligence"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "A New Median Filter Circuit Design Based on Atomic Silicon Quantum-Dot for Digital Image Processing and IoT Applications",
-    "authors": "Seyed-Sajad Ahmadpour; Danial Bakhshayeshi Avval; Nima Jafari Navimipour; Hadi Rasmi; Arash Heidari; Sankit Ramkrishna Kassa; Neeraj Kumar Misra; Ahmad Habibizad Navin; Mohammad Mosleh; Mehdi Hosseinzadeh; Mukesh Patidar",
-    "venue": "IEEE Internet of Things Journal"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "A new nano-scale authentication architecture for improving the security of human-computer interaction systems based on quantum computing",
-    "authors": "Seyed-Sajad Ahmadpour; Muhammad Zohaib; Nima Jafari Navimipour; Neeraj Kumar Misra; Mehdi Hosseinzadeh",
-    "venue": "Analog Integrated Circuits and Signal Processing"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "Blockchain-based coal supply chain management system for thermal power plants",
-    "authors": "Md. Imran Alam; Shwet Khatri; Dhirendra Kumar Shukla; Neeraj Kumar Misra; Sambit Satpathy; Musawer Hakimi",
-    "venue": "Discover Computing"
+    "title": "COVID-19 Pandemic: A Worldwide Critical Review with the Machine Learning Model-Based Prediction",
+    "authors": "Neeraj Kumar Misra; Sanchali Das; Sambit Satpathy; Santosh Reddy Addula; Munesh Chandra Trivedi",
+    "venue": "Journal of The Institution of Engineers (India): Series B",
+    "doi": "10.1007/s40031-024-01155-3"
   },
   {
     "year": 2025,
     "type": "Journal",
     "title": "Colon cancer classification and detection by novel CMNV2 model and methods of deep learning",
-    "authors": "Baddam Anil Kumar; Neeraj Kumar Misra",
-    "venue": "Neural Computing and Applications"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "Hybrid CMNV2: DeepFake Faces Classification and Recognition using Deep Learning Methods",
-    "authors": "Baddam Anil Kumar; Neeraj Kumar Misra; Nirupma Pathak; Musawer Hakimi",
-    "venue": "Results in Engineering"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "Nanotechnology QCA-based sub-components of processor design and application of futuristic low-power design",
-    "authors": "Neeraj Kumar Misra; Nirupma Pathak; Bandan Bhoi; Nima Jafari Navimipour",
-    "venue": "FACTA UNIVERSITATIS Series Electronics and Energetics"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "Optimizing software cost estimation with a novel adaptation-based approach using evolutionary algorithms",
-    "authors": "Avjeet Singh; Shailendra Pratap Singh; Neeraj Kumar Misra; Sambit Satpathy",
-    "venue": "Discover Computing"
-  },
-  {
-    "year": 2025,
-    "type": "Journal",
-    "title": "Scalable and Low-Power Reversible Logic for Future Devices: QCA and IBM-Based Gate Realization",
-    "authors": "Seyed-Sajad Ahmadpour; Nima Jafari Navimipour; Muhammad Zohaib; Neeraj Kumar Misra; Mahsa Rastegar Pour; Hadi Rasmi; Sankit Ramkrishna Kassa; Jadav Chandra Das",
-    "venue": "Sustainable Computing: Informatics and Systems"
+    "authors": "B. Anil Kumar; Neeraj Kumar Misra",
+    "venue": "Neural Computing and Applications",
+    "doi": "10.1007/s00521-024-10563-x"
   },
   {
     "year": 2024,
     "type": "Book Chapter",
     "title": "A Comparison of the Performance of Different Machine Learning Algorithms for Detecting Face Masks",
     "authors": "Andra Likhith Sai; Gona Jordan Ryan; Namoju Prudhvi Sai; Neeraj Kumar Misra",
-    "venue": "Book chapter"
+    "venue": "AI-Driven IoT Systems for Industry 4.0",
+    "doi": "10.1201/9781003432319-22"
   },
   {
     "year": 2024,
     "type": "Journal",
-    "title": "A cost-and energy-efficient SRAM design based on a new 5-input majority gate in QCA nanotechnology",
-    "authors": "Seyed-Sajad Ahmadpour; Muhammad Zohaib; Nima Jafari Navimipour; Neeraj Kumar Misra; Hadi Rasmi; Huseyn Salahov; Danial Bakhshayeshi Avval; Ahmad Habibizad Navin",
+    "title": "A cost- and energy-efficient SRAM design based on a new 5 i-p majority gate in QCA nanotechnology",
+    "authors": "Sankit Kassa; Seyed-Sajad Ahmadpour; Vijay Lamba; Neeraj Kumar Misra; Nima Jafari Navimipour; Ketan Kotecha",
     "venue": "Materials Science and Engineering: B",
     "doi": "10.1016/j.mseb.2024.117249"
   },
   {
     "year": 2024,
     "type": "Journal",
-    "title": "COVID-19 Pandemic: A Worldwide Critical Review with the Machine Learning Model-Based Prediction",
-    "authors": "Neeraj Kumar Misra; Sanchali Das; Sambit Satpathy; Munesh Chandra Trivedi",
-    "venue": "Journal of The Institution of Engineers (India): Series B"
-  },
-  {
-    "year": 2024,
-    "type": "Journal",
     "title": "Low-energy 3:2 Compressor Using XOR-XNOR Gate Combined with 2:1 Multiplexer in QCA Technology",
-    "authors": "Neeraj Kumar Misra; Sankit Kassa; Seyed-Sajad Ahmadpour; Bandan Kumar Bhoi",
-    "venue": "Radioelectronics and Communications Systems"
+    "authors": "Sankit Kassa; Neeraj Kumar Misra; Seyed-Sajad Ahmadpour; Bandan Kumar Bhoi",
+    "venue": "Radioelectronics and Communications Systems",
+    "doi": "10.3103/S0735272724030014"
   },
   {
     "year": 2024,
     "type": "Journal",
     "title": "Masked face age and gender identification using CAFFE-modified MobileNetV2 on photo and real-time video images by transfer learning and deep learning techniques",
-    "authors": "B. Anil Kumar; Neeraj Kumar Misra",
+    "authors": "B.Anil Kumar; Neeraj Kumar Misra",
     "venue": "Expert Systems with Applications",
     "doi": "10.1016/j.eswa.2024.123179"
   },
@@ -204,155 +252,168 @@
     "type": "Journal",
     "title": "Utilizing a Novel Universal Quantum Gate in the Design of Fault-Tolerant Architecture",
     "authors": "Neeraj Kumar Misra; Bandan Kumar Bhoi; Sankit Ramkrishna Kassa",
-    "venue": "Nano Communication Networks"
+    "venue": "Nano Communication Networks",
+    "doi": "10.1016/j.nancom.2023.100482"
+  },
+  {
+    "year": 2024,
+    "type": "Journal",
+    "title": "Signal Frequency Estimation via Kalman Filter and Least Squares Approach for Non-uniform Signals",
+    "authors": "Thirumalesh Nizampatnam; Neeraj Kumar Misra",
+    "venue": "Journal of The Institution of Engineers (India): Series B",
+    "doi": "10.1007/s40031-024-01020-3"
+  },
+  {
+    "year": 2023,
+    "type": "Journal",
+    "title": "Cost-effective architecture of decoder circuits and futuristic scope in the era of nano-computing",
+    "authors": "B. Kumar Bhoi; N. Kumar Misra; P. Bharti",
+    "venue": "Scientia Iranica",
+    "doi": "10.24200/sci.2022.58661.5846"
   },
   {
     "year": 2023,
     "type": "Journal",
     "title": "A novel design of coplanar 8-bit ripple carry adder using field-coupled quantum-dot cellular automata nanotechnology",
-    "authors": "Sankit Kassa; Neeraj Kumar Misra; Seyed-Sajad Ahmadpour; Narendar Vadthiya",
-    "venue": "The European Physical Journal Plus"
-  },
-  {
-    "year": 2023,
-    "type": "Journal",
-    "title": "A novel design of reversible quantum multiplier based on multiple-control toffoli synthesis",
-    "authors": "Mojtaba Noorallahzadeh; Mohammad Mosleh; Neeraj Kumar Misra; Amin Mehranzadeh",
-    "venue": "Quantum Information Processing"
-  },
-  {
-    "year": 2023,
-    "type": "Journal",
-    "title": "An AI-Based Newly Developed Analytical Formulation for Discharging Behavior of Supercapacitors with the Integration of a Review of Supercapacitor Challenges and Advancement Using Quantum Dots",
-    "authors": "Sambit Satpathy; Neeraj Kumar Misra; Vishal Goyal; Sanchali Das; Vishnu Sharma; Shabir Ali",
-    "venue": "Symmetry"
-  },
-  {
-    "year": 2023,
-    "type": "Journal",
-    "title": "An ultra-efficient design of fault-tolerant 3-input majority gate (FTMG) with an error probability model based on quantum-dots",
-    "authors": "Seyed-Sajad Ahmadpour; Nima Jafari Navimipour; Sankit Ramkrishna Kassa; Neeraj Kumar Misra; Senay Yalçin",
-    "venue": "Computers & Electrical Engineering"
-  },
-  {
-    "year": 2023,
-    "type": "Journal",
-    "title": "Efficient architecture for arithmetic designs using perpendicular NanoMagnetic Logic",
-    "authors": "Neeraj Kumar Misra; Bandan Kumar Bhoi",
-    "venue": "Nano Communication Networks"
+    "authors": "Sankit Kassa; Neeraj Kumar Misra; Seyed Sajad Ahmadpour; Vijay Lamba; Narendar Vadthiya",
+    "venue": "European Physical Journal Plus",
+    "doi": "10.1140/epjp/s13360-023-04369-4"
   },
   {
     "year": 2023,
     "type": "Journal",
     "title": "Synthesis and evaluation of structure of CAM memory by QCA computing technique",
     "authors": "Nirupma Pathak; Neeraj Kumar Misra; Santosh Kumar",
-    "venue": "International Journal of Computational Science and Engineering"
+    "venue": "International Journal of Computational Science and Engineering",
+    "doi": "10.1504/IJCSE.2023.135291"
   },
   {
-    "year": 2022,
+    "year": 2023,
     "type": "Journal",
-    "title": "Clarification of Power Loss Redemption through Reversibility Concept",
-    "authors": "Nirupma Pathak; Santosh Kumar; Neeraj Kumar Misra",
-    "venue": "Journal article"
+    "title": "A novel design of reversible quantum multiplier based on multiple-control toffoli synthesis",
+    "authors": "Mojtaba Noorallahzadeh; Mohammad Mosleh; Neeraj Kumar Misra; Amin Mehranzadeh",
+    "venue": "Quantum Information Processing",
+    "doi": "10.1007/s11128-023-03918-1"
   },
   {
-    "year": 2022,
+    "year": 2023,
     "type": "Book Chapter",
-    "title": "Concept and Algorithm of Quantum Computing During Pandemic Situation of COVID-19",
-    "authors": "Nirupma Pathak; Neeraj Kumar Misra; Bandan Kumar Bhoi; Santosh Kumar",
-    "venue": "Smart Systems: Innovations in Computing, Springer",
-    "doi": "10.1007/978-981-16-2877-1_48"
+    "title": "Design and Analysis CMOS-Based DRAM Cell Structures for High-Performance Embedded System",
+    "authors": "Prateek Asthana; Ritesh Kumar Kushwaha; Anil Kumar Sahu; Neeraj Kumar Misra",
+    "venue": "Lecture Notes in Electrical Engineering",
+    "doi": "10.1007/978-981-19-2308-1_31"
+  },
+  {
+    "year": 2023,
+    "type": "Journal",
+    "title": "An in-depth study of the electrical characterization of supercapacitors for recent trends in energy storage system",
+    "authors": "Sambit Satpathy; Neeraj Kumar Misra; Dhirendra kumar Shukla; Vishal Goyal; Bidyut K. Bhattacharyya; Chandra Shekhar Yadav",
+    "venue": "Journal of Energy Storage",
+    "doi": "10.1016/j.est.2022.106198"
+  },
+  {
+    "year": 2023,
+    "type": "Journal",
+    "title": "An AI-Based Newly Developed Analytical Formulation for Discharging Behavior of Supercapacitors with the Integration of a Review of Supercapacitor Challenges and Advancement Using Quantum Dots",
+    "authors": "Sambit Satpathy; Neeraj Kumar Misra; Vishal Goyal; Sanchali Das; Vishnu Sharma; Shabir Ali",
+    "venue": "Symmetry",
+    "doi": "10.3390/sym15040844"
+  },
+  {
+    "year": 2023,
+    "type": "Conference",
+    "title": "Proficient n-bit Full Adder Circuit Designs in Field-Coupled QCA Nanotechnology",
+    "authors": "Sankit Kassa; Neeraj Kumar Misra; Narendar Vadthiya; Vijay Lamba",
+    "venue": "2023 IEEE 20th India Council International Conference, INDICON 2023",
+    "doi": "10.1109/INDICON59947.2023.10440879"
+  },
+  {
+    "year": 2023,
+    "type": "Journal",
+    "title": "Efficient architecture for arithmetic designs using perpendicular NanoMagnetic Logic",
+    "authors": "Neeraj Kumar Misra; Bandan Kumar Bhoi",
+    "venue": "Nano Communication Networks",
+    "doi": "10.1016/j.nancom.2023.100454"
+  },
+  {
+    "year": 2023,
+    "type": "Journal",
+    "title": "A low-power, wideband-tunable, nano-dimension based CMOS LC ladder filter designed using GmC",
+    "authors": "Nupur Mittal; Imran Ullah Khan; Neeraj Kumar Misra",
+    "venue": "International Journal of Nano Dimension",
+    "doi": "10.22034/IJND.2023.1986547.2222"
+  },
+  {
+    "year": 2023,
+    "type": "Journal",
+    "title": "An ultra-efficient design of fault-tolerant 3-input majority gate (FTMG) with an error probability model based on quantum-dots",
+    "authors": "Seyed-Sajad Ahmadpour; Nima Jafari Navimipour; Sankit Kassa; Neeraj Kumar Misra; Senay Yalcin",
+    "venue": "Computers and Electrical Engineering",
+    "doi": "10.1016/j.compeleceng.2023.108865"
   },
   {
     "year": 2022,
     "type": "Journal",
     "title": "Content Addressable Memory Design in 3D pNML for Energy-Aware Sustainable Computing",
     "authors": "Nirupma Pathak; Bandan Kumar Bhoi; Neeraj Kumar Misra; Santosh Kumar",
-    "venue": "Journal of Circuits, Systems and Computers"
-  },
-  {
-    "year": 2022,
-    "type": "Journal",
-    "title": "Cost-effective architecture of decoder circuits and futuristic scope in the era of nano-computing",
-    "authors": "Neeraj Kumar Misra; B. Kumar Bhoi",
-    "venue": "Scientia Iranica"
+    "venue": "Journal of Circuits, Systems and Computers",
+    "doi": "10.1142/S021812662250178X"
   },
   {
     "year": 2022,
     "type": "Book Chapter",
     "title": "Design and Performance Analysis of MIMO Patch Antenna Using CST Microwave Studio",
     "authors": "Anil Kumar Sahu; Neeraj Kumar Misra; K. Mounika; Prakash Chandra Sharma",
-    "venue": "Smart Innovation"
+    "venue": "Smart Innovation, Systems and Technologies",
+    "doi": "10.1007/978-981-16-2877-1_39"
   },
   {
     "year": 2022,
     "type": "Journal",
-    "title": "Design, Synthesis and Assessment of QCA Primitives of 5-input Majority Gate in Field-coupled QCA Nanotechnology",
-    "authors": "Sankit Kassa; Neeraj Kumar Misra; R. K. Nagaria",
-    "venue": "Optik"
+    "title": "Fractographic properties of electrode material of supercapacitor (carbon aerogel) with its application",
+    "authors": "Sambit Satpathy; Munesh Chandra Trivedi; Vishal Goyal; Chandra Shekhar Yadav; Neeraj Kumar Mishra",
+    "venue": "Advances in Materials and Processing Technologies",
+    "doi": "10.1080/2374068X.2021.1953921"
   },
   {
     "year": 2022,
     "type": "Journal",
-    "title": "Low Power LC-Quadrature VCO with Superior Phase Noise Performance in 0.13 µm RF-CMOS Process for Modern WLAN Application",
-    "authors": "Imran Ullah Khan; Deepak Balodi; Neeraj Kumar Misra",
-    "venue": "Circuits Systems and Signal Processing"
-  },
-  {
-    "year": 2022,
-    "type": "Book Chapter",
-    "title": "New Characterization of Electrode of Supercapacitor with Its Application as a Backup Power Supply",
-    "authors": "Sambit Satpathy; Prakash Mohan; Chandra Shekhar Yadav; Neeraj Kumar Misra",
-    "venue": "Book chapter"
+    "title": "Design, Synthesis and Assessment of QCA primitives of 5-input Majority gate in field-coupled QCA Nanotechnology",
+    "authors": "Sankit Ramkrishna Kassa; Neeraj Kumar Misra; Rajendra Nagaria",
+    "venue": "Optik",
+    "doi": "10.1016/j.ijleo.2022.170059"
   },
   {
     "year": 2022,
     "type": "Journal",
     "title": "Optimal Designs of Reversible/Quantum Decoder Circuit Using New Quantum Gates",
-    "authors": "Neeraj Kumar Misra; Ayyoub Slimani; Achour Benslama",
-    "venue": "International Journal of Theoretical Physics"
+    "authors": "Ayyoub Slimani; Achour Benslama; Neeraj Kumar Misra",
+    "venue": "International Journal of Theoretical Physics",
+    "doi": "10.1007/s10773-022-05017-w"
   },
   {
-    "year": 2021,
+    "year": 2022,
     "type": "Journal",
-    "title": "Application of Taguchi arrays using DOE for optimizing processing and understanding sputtered coated ZnO TFTs",
-    "authors": "Dinesh Kumar; Tiago Carneiro Gomes; Neeraj Kumar Misra; J. Kettle",
-    "venue": "Materials Today Proceedings"
+    "title": "Low Power LC-Quadrature VCO with Superior Phase Noise Performance in 0.13 µm RF-CMOS Process for Modern WLAN Application",
+    "authors": "Imran Ullah Khan; Deepak Balodi; Neeraj Kumar Misra",
+    "venue": "Circuits, Systems, and Signal Processing",
+    "doi": "10.1007/s00034-021-01921-4"
   },
   {
-    "year": 2021,
-    "type": "Journal",
-    "title": "Design and Implementation of Security Device for Patient Health Monitoring Systems",
-    "authors": "Anil Kumar Sahu; Neeraj Kumar Misra; Dinesh Kumar",
-    "venue": "IOP Conference Series: Materials Science and Engineering"
+    "year": 2022,
+    "type": "Book Chapter",
+    "title": "Concept and Algorithm of Quantum Computing During Pandemic Situation of COVID-19",
+    "authors": "Nirupma Pathak; Neeraj Kumar Misra; Bandan Kumar Bhoi; Santosh Kumar",
+    "venue": "Smart Innovation, Systems and Technologies",
+    "doi": "10.1007/978-981-16-2877-1_48"
   },
   {
     "year": 2021,
     "type": "Journal",
     "title": "Designing digital circuits using 3D nanomagnetic logic architectures",
     "authors": "Bandan Kumar Bhoi; Nirupma Pathak; Santosh Kumar; Neeraj Kumar Misra",
-    "venue": "Journal of Computational Electronics"
-  },
-  {
-    "year": 2021,
-    "type": "Journal",
-    "title": "Forced stack sleep transistor (FORTRAN): A new leakage current reduction approach in CMOS based circuit designing",
-    "authors": "Sankit Kassa; Neeraj Kumar Misra; Rajendra Nagaria",
-    "venue": "FACTA UNIVERSITATIS Series Electronics and Energetics"
-  },
-  {
-    "year": 2021,
-    "type": "Journal",
-    "title": "Fractographic properties of electrode material of supercapacitor (carbon aerogel) with its application",
-    "authors": "Sambit Satpathy; Chandra Trivedi; Vishal Goyal; Neeraj Kumar Misra",
-    "venue": "Advances in Materials and Processing Technologies"
-  },
-  {
-    "year": 2021,
-    "type": "Journal",
-    "title": "My Learning Experience towards the Emerging Domain of Quantum Computing",
-    "authors": "Neeraj Kumar Misra",
-    "venue": "Journal article"
+    "venue": "Journal of Computational Electronics",
+    "doi": "10.1007/s10825-020-01647-7"
   },
   {
     "year": 2021,
@@ -364,153 +425,109 @@
   },
   {
     "year": 2021,
-    "type": "Conference Paper",
-    "title": "Reversible Gate Mapping into QCA Explicit Cells Packed with Single Layer",
-    "authors": "Neeraj Pathak; Neeraj Kumar Misra; B K Bhoi; S Kumar",
-    "venue": "IOP Conference Series: Materials Science and Engineering"
-  },
-  {
-    "year": 2021,
-    "type": "Journal",
-    "title": "Study of Memory Cell Architectures in QCA Technology",
-    "authors": "Sushmitha Yadav; Neeraj Kumar Misra; Anil Kumar Sahu; Sankit R Kassa",
-    "venue": "Turkish Journal of Computer and Mathematics Education"
+    "type": "Conference",
+    "title": "Application of Taguchi arrays using DOE for optimizing processing and understanding sputtered coated ZnO TFTs",
+    "authors": "Dinesh Kumar; Tiago Gomes; Neeraj Kumar Misra; Anil Kumar Sahu; J. Kettle",
+    "venue": "Materials Today: Proceedings",
+    "doi": "10.1016/j.matpr.2021.02.710"
   },
   {
     "year": 2020,
-    "type": "Journal",
-    "title": "An Efficient CTDSM Based On GM-C Quantizer and Improved Dynamic Element Matching",
-    "authors": "Anil Kumar Sahu; Vivek Kumar Chandra; Professor G R Sinha; Neeraj Kumar Misra",
-    "venue": "IET Circuits, Devices & Systems"
-  },
-  {
-    "year": 2020,
-    "type": "Journal",
-    "title": "DESIGN OF MEDIAN FILTER IN QUANTUM-DOT CELLULAR AUTOMATA FOR IMAGE PROCESSING APPLICATIONS",
+    "type": "Book Chapter",
+    "title": "A Redundant Adder Architecture in Ternary Quantum-Dot Cellular Automata",
     "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Ipsita Dash; Ankita Patra",
-    "venue": "Advances and Applications in Mathematical Sciences"
+    "venue": "Smart Innovation, Systems and Technologies",
+    "doi": "10.1007/978-981-13-9282-5_35"
   },
   {
     "year": 2020,
     "type": "Journal",
     "title": "Synthesis and simulation study of non-restoring cell architecture layout in perpendicular nano-magnetic logic",
-    "authors": "Neeraj Kumar Misra; Bandan Kumar Bhoi; Manoranjan Pradhan",
-    "venue": "Journal of Computational Electronics"
+    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
+    "venue": "Journal of Computational Electronics",
+    "doi": "10.1007/s10825-019-01432-1"
+  },
+  {
+    "year": 2020,
+    "type": "Journal",
+    "title": "Efficient CTDSM based on GM-C quantiser and improved dynamic element matching",
+    "authors": "Anil Kumar Sahu; Vivek Kumar Chandra; Ganesh Ram Sinha; Neeraj Kumar Misra",
+    "venue": "IET Circuits, Devices and Systems",
+    "doi": "10.1049/iet-cds.2019.0404"
+  },
+  {
+    "year": 2019,
+    "type": "Book Chapter",
+    "title": "Analyzing Design Parameters of Nano-Magnetic Technology Based Converter Circuit",
+    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misa; Shailesh Singh Chouhan; Sarthak Acharya",
+    "venue": "Communications in Computer and Information Science",
+    "doi": "10.1007/978-981-32-9767-8_4"
+  },
+  {
+    "year": 2019,
+    "type": "Book Chapter",
+    "title": "An explicit cell-based nesting robust architecture and analysis of full adder",
+    "authors": "Bandan Kumar Bhoi; Tusarjyoti Das; Neeraj Kumar Misra; Rashmishree Rout",
+    "venue": "Lecture Notes in Electrical Engineering",
+    "doi": "10.1007/978-981-13-2685-1_52"
+  },
+  {
+    "year": 2019,
+    "type": "Book Chapter",
+    "title": "A novel and efficient design for squaring units by quantum-dot cellular automata",
+    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
+    "venue": "Lecture Notes in Electrical Engineering",
+    "doi": "10.1007/978-981-13-1906-8_3"
+  },
+  {
+    "year": 2019,
+    "type": "Book Chapter",
+    "title": "Implementation of Non-restoring Reversible Divider Using a Quantum-Dot Cellular Automata",
+    "authors": "Ritesh Singh; Neeraj Kumar Misra; Bandan Bhoi",
+    "venue": "Advances in Intelligent Systems and Computing",
+    "doi": "10.1007/978-981-10-8055-5_41"
   },
   {
     "year": 2019,
     "type": "Journal",
     "title": "A modular approach for testable conservative reversible multiplexer circuit for nano-electronic confine application",
     "authors": "Nirupma Pathak; Santosh Kumar; Neeraj Kumar Misra; Bandan Kumar Bhoi",
-    "venue": "International Nano Letters"
-  },
-  {
-    "year": 2019,
-    "type": "Book Chapter",
-    "title": "A Redundant Adder Architecture in Ternary Quantum-Dot Cellular Automata",
-    "authors": "Neeraj Kumar Misra; Bandan Kumar Bhoi; Ipsita Dash",
-    "venue": "Smart Innovation, Springer"
+    "venue": "International Nano Letters",
+    "doi": "10.1007/s40089-019-00283-9"
   },
   {
     "year": 2019,
     "type": "Journal",
-    "title": "Analysis on Fault Mapping of Reversible Gates with Extended Hardware Description Language for Quantum Dot Cellular Automata Approach",
-    "authors": "Neeraj Kumar Misra; Bandan Kumar Bhoi",
-    "venue": "Sensor Letters"
-  },
-  {
-    "year": 2019,
-    "type": "Book Chapter",
-    "title": "Analyzing Design Parameters of Nano-Magnetic Technology Based Converter Circuit",
-    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Shailesh Singh Chouhan; Sarthak Acharya",
-    "venue": "Proceedings of the VLSI Design and Test – 23rd International Symposium"
-  },
-  {
-    "year": 2019,
-    "type": "Journal",
-    "title": "Low-Cost Synthesis Approach for Reversible Authenticator Circuits in QCA Environment",
+    "title": "Low-cost synthesis approach for reversible authenticator circuits in QCA environment",
     "authors": "Bandan Bhoi; Neeraj Kumar Misra; Lafifa Jamal; Manoranjan Pradhan",
     "venue": "International Journal of Nanoelectronics and Materials"
   },
   {
-    "year": 2018,
+    "year": 2019,
     "type": "Book Chapter",
-    "title": "A Novel and Efficient Design for Squaring Units by Quantum-Dot Cellular Automata",
-    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
-    "venue": "Advances in Intelligent Systems and Computing"
-  },
-  {
-    "year": 2018,
-    "type": "Journal",
-    "title": "A novel vedic divider based crypto-hardware for nanocomputing paradigm: An extended perspective",
-    "authors": "Bandan Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
-    "venue": "Journal article"
+    "title": "Synthesis methods of Baugh-Wooley multiplier and non-restoring divider to enhance primitive’s results of QCA circuits",
+    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan; Rashmishree Rout",
+    "venue": "Smart Innovation, Systems and Technologies",
+    "doi": "10.1007/978-981-13-1921-1_24"
   },
   {
     "year": 2018,
     "type": "Book Chapter",
-    "title": "An Explicit Cell-Based Nesting Robust Architecture and Analysis of Full Adder",
-    "authors": "Bandan Kumar Bhoi; Tusarjyoti Das; Neeraj Kumar Misra; Rashmishree Rout",
-    "venue": "Book chapter"
-  },
-  {
-    "year": 2018,
-    "type": "Book",
-    "title": "Analysis and Optimization of Quantum circuits",
-    "authors": "Neeraj Kumar Misra; Bandan Bhoi",
-    "venue": "Book"
+    "title": "Novel robust design for reversible code converters and binary incrementer with quantum-dot cellular automata",
+    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
+    "venue": "Advances in Intelligent Systems and Computing",
+    "doi": "10.1007/978-981-10-7245-1_20"
   },
   {
     "year": 2018,
     "type": "Book Chapter",
-    "title": "Design of Conservative Gate and their Novel Application in Median Filtering in Emerging QCA Nanocircuit",
+    "title": "Design of conservative gate and their novel application in median filtering in emerging QCA nanocircuit",
     "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
-    "venue": "Advances in Intelligent Systems and Computing"
+    "venue": "Advances in Intelligent Systems and Computing",
+    "doi": "10.1007/978-981-10-8228-3_13"
   },
   {
     "year": 2018,
-    "type": "Journal",
-    "title": "Design of magnetic dipole based 3D integration nano-circuits for future electronics application",
-    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
-    "venue": "International Journal of Nano Dimension"
-  },
-  {
-    "year": 2018,
-    "type": "Conference Paper",
-    "title": "Implementation of Non-restoring Reversible Divider Using a Quantum-Dot Cellular Automata",
-    "authors": "Ritesh Singh; Neeraj Kumar Misra; Bandan Bhoi",
-    "venue": "Advances in Intelligent Systems and Computing"
-  },
-  {
-    "year": 2018,
-    "type": "Journal",
-    "title": "LOW POWER AND HIGH SPEED DIVERSE DIGITAL CIRCUIT FOR SUB-THRESHOLD LEVEL",
-    "authors": "Garapati Nikhila; Neeraj Kumar Misra",
-    "venue": "Journal article"
-  },
-  {
-    "year": 2018,
-    "type": "Book Chapter",
-    "title": "Synthesis Methods of Baugh-Wooley Multiplier and Non-restoring Divider to Enhance Primitive’s Results of QCA Circuits",
-    "authors": "Neeraj Kumar Misra; Bandan Bhoi",
-    "venue": "Smart Innovation"
-  },
-  {
-    "year": 2017,
-    "type": "Journal",
-    "title": "A universal reversible gate architecture for designing n-bit comparator structure in quantum-dot cellular automata",
-    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
-    "venue": "International Journal of Grid and Distributed Computing"
-  },
-  {
-    "year": 2017,
-    "type": "Journal",
-    "title": "Design and evaluation of an efficient parity-preserving reversible QCA gate with online testability",
-    "authors": "Bandan Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
-    "venue": "Cogent Engineering"
-  },
-  {
-    "year": 2017,
     "type": "Journal",
     "title": "Design of conservative, reversible sequential logic for cost efficient emerging nano circuits with enhanced testability",
     "authors": "Neeraj Kumar Misra; Subodh Wairya; Bibhash Sen",
@@ -518,28 +535,12 @@
     "doi": "10.1016/j.asej.2017.02.005"
   },
   {
-    "year": 2017,
-    "type": "Journal",
-    "title": "Novel conservative reversible error control circuits based on molecular QCA",
-    "authors": "Neeraj Kumar Misra; Bibhash Sen; Subodh Wairya",
-    "venue": "International Journal of Computer Applications in Technology",
-    "doi": "10.1504/IJCAT.2017.086558"
-  },
-  {
-    "year": 2017,
-    "type": "Journal",
-    "title": "Novel Tree Structure Based Conservative Reversible Binary Coded Decimal Adder and Sequential Circuit with Added High Testability",
-    "authors": "Neeraj Kumar Misra; Bibhash Sen; Subodh Wairya",
-    "venue": "Journal of Computational and Theoretical Nanoscience",
-    "doi": "10.1166/jctn.2017.6772"
-  },
-  {
-    "year": 2017,
-    "type": "Journal",
-    "title": "Testable Novel Parity-Preserving Reversible Gate and Low-Cost Quantum Decoder Design in 1D Molecular-QCA",
+    "year": 2018,
+    "type": "Book Chapter",
+    "title": "A novel parity preserving reversible binary-to-BCD code converter with testability of building blocks in quantum circuit",
     "authors": "Neeraj Kumar Misra; Bibhash Sen; Subodh Wairya; Bandan Bhoi",
-    "venue": "Journal of Circuits, Systems, and Computers",
-    "doi": "10.1142/S0218126617501456"
+    "venue": "Advances in Intelligent Systems and Computing",
+    "doi": "10.1007/978-981-10-8228-3_35"
   },
   {
     "year": 2017,
@@ -550,48 +551,59 @@
     "doi": "10.1007/s10825-017-0960-4"
   },
   {
-    "year": 2016,
+    "year": 2017,
     "type": "Journal",
-    "title": "Approach to Design a High Performance Fault-Tolerant Reversible ALU",
-    "authors": "Neeraj Kumar Misra; Subodh Wairya; V. K. Singh",
-    "venue": "International Journal of Circuits and Architecture Design",
-    "doi": "10.1504/IJCAD.2016.075913"
+    "title": "Testable Novel Parity-Preserving Reversible Gate and Low-Cost Quantum Decoder Design in 1D Molecular-QCA",
+    "authors": "Neeraj Kumar Misra; Bibhash Sen; Subodh Wairya; Bandan Bhoi",
+    "venue": "Journal of Circuits, Systems and Computers",
+    "doi": "10.1142/S0218126617501456"
   },
   {
-    "year": 2016,
+    "year": 2017,
     "type": "Journal",
-    "title": "Design of Quantum Dot Cellular Automata Based Parity Generator and Checker with Minimum Clocks and Latency",
-    "authors": "Prateek Agrawal; S.R.P. Sinha; Neeraj Kumar Misra; Subodh Wairya",
-    "venue": "International Journal of Modern Education and Computer Science",
-    "doi": "10.5815/ijmecs.2016.08.02"
+    "title": "A universal reversible gate architecture for designing n-bit comparator structure in quantum-dot cellular automata",
+    "authors": "Bandan Kumar Bhoi; Neeraj Kumar Misra; Manoranjan Pradhan",
+    "venue": "International Journal of Grid and Distributed Computing",
+    "doi": "10.14257/ijgdc.2017.10.9.03"
   },
   {
-    "year": 2016,
+    "year": 2017,
     "type": "Journal",
-    "title": "Designing Conservative Reversible N-Bit Binary Comparator for Emerging Quantum-Dot Cellular Automata Nano Circuits",
+    "title": "Novel tree structure based conservative reversible binary coded decimal adder and sequential circuit with added high testability",
     "authors": "Neeraj Kumar Misra; Bibhash Sen; Subodh Wairya",
-    "venue": "Journal of Nanoengineering and Nanomanufacturing",
-    "doi": "10.1166/jnan.2016.1286"
+    "venue": "Journal of Computational and Theoretical Nanoscience",
+    "doi": "10.1166/jctn.2017.6772"
+  },
+  {
+    "year": 2017,
+    "type": "Journal",
+    "title": "Design and evaluation of an efficient parity-preserving reversible QCA gate with online testability",
+    "authors": "Bandan Boi; Neeraj Kumar Misra; Manoranjan Pradhan",
+    "venue": "Cogent Engineering",
+    "doi": "10.1080/23311916.2017.1416888"
+  },
+  {
+    "year": 2017,
+    "type": "Journal",
+    "title": "Novel conservative reversible error control circuits based on molecular QCA",
+    "authors": "Neeraj Kumar Misra; Bibhash Sen; Subodh Wairya",
+    "venue": "International Journal of Computer Applications in Technology",
+    "doi": "10.1504/IJCAT.2017.086558"
   },
   {
     "year": 2016,
-    "type": "Conference Paper",
-    "title": "Optimized Approach for Reversible Code Converters Using Quantum Dot Cellular Automata",
-    "authors": "Neeraj Kumar Misra; Subodh Wairya; V. K. Singh",
-    "venue": "4th International Conference on Frontiers in Intelligent Computing: Theory and Applications"
+    "type": "Book Chapter",
+    "title": "Optimized approach for reversible code converters using quantum dot cellular automata",
+    "authors": "Neeraj Kumar Misra; Subodh Wairya; V.K. Singh",
+    "venue": "Advances in Intelligent Systems and Computing",
+    "doi": "10.1007/978-81-322-2695-6_31"
   },
   {
-    "year": 2015,
-    "type": "Journal",
-    "title": "Cost Efficient Design of Reversible Adder Circuits for Low Power Applications",
-    "authors": "Neeraj Kumar Misra; Mukesh Kumar Kushwaha; Subodh Wairya; Amit Kumar",
-    "venue": "International Journal of Computer Applications"
-  },
-  {
-    "year": 2015,
-    "type": "Journal",
-    "title": "Frame of Reversible BCD Adder and Carry Skip BCD Adder and Optimization Using New Reversible Logic Gates for Quantum-Dot Cellular Automata",
+    "year": 2014,
+    "type": "Conference",
+    "title": "An inventive design of 4∗4 bit reversible NS gate",
     "authors": "Neeraj Kumar Misra; Subodh Wairya; Vinod Kumar Singh",
-    "venue": "Australian Journal of Basic and Applied Sciences"
+    "venue": "International Conference on Recent Advances and Innovations in Engineering, ICRAIE 2014",
+    "doi": "10.1109/ICRAIE.2014.6909323"
   }
 ]
