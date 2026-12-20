@@ -7,6 +7,14 @@
     "venue": "Integration"
   },
   {
+  "year": 2026,
+  "type": "Journal",
+  "title": "A low-quantum-cost reversible circuit for future image-processing hardware: design and Qiskit-based verification",
+  "authors": "Mojtaba Noorallahzadeh; Seyed-Sajad Ahmadpour; Neeraj Kumar Misra; Muhammad Ateeq; Naim Ajlouni; Nima Jafari Navimipour",
+  "venue": "Ain Shams Engineering Journal",
+  "doi": "10.1016/j.asej.2026.104420"
+}
+  {
     "year": 2026,
     "type": "Journal",
     "title": "Design and Noise-Aware Validation of a Testable Dual-Edge Triggered Reversible D Flip-Flop Using IBM Quantum Qiskit Simulation",
@@ -35,6 +43,14 @@
     "venue": "Journal of Circuits, Systems and Computers"
   },
   {
+  "year": 2026,
+  "type": "Journal",
+  "title": "A comprehensive review of nanomaterial advances in green hydrogen production and storage systems",
+  "authors": "Murugaperumal Krishnamoorthy; D. Ashokaraju; N. Muraly; Neeraj Kumar Misra; Arulselvi Ramasamy; Shanmugasundaram Hariharan; K. Sangeetha",
+  "venue": "Discover Sustainability",
+  "doi": "10.1007/s43621-026-03774-w"
+}
+  {
     "year": 2026,
     "type": "Journal",
     "title": "Parasitically coupled 16-port massive MIMO antenna for mmWave applications",
@@ -62,6 +78,14 @@
     "authors": "Naga Raju Bathula; Neeraj Kumar Misra",
     "venue": "IEEE Access"
   },
+  {
+  "year": 2026,
+  "type": "Journal",
+  "title": "Hybrid Adaptive Kalman–Variational Mode Decomposition Framework for High-Precision Frequency Estimation in Noisy and Non-Stationary Environments",
+  "authors": "Thirumalesh Nizampatnam; Neeraj Kumar Misra",
+  "venue": "IEEE Access",
+  "doi": "10.1109/ACCESS.2026.3740137"
+}
   {
     "year": 2026,
     "type": "Journal",
